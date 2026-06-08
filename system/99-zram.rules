@@ -1,0 +1,1 @@
+KERNEL=="zram0", ATTR{disksize}="8G", ATTR{comp_algorithm}="zstd"
